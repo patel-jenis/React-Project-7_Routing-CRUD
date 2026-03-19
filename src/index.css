@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.gradient {
+    background: linear-gradient(to bottom,
+            rgba(59, 130, 246, 0.10) 0%,
+            rgba(59, 130, 246, 0.06) 15%,
+            #ffffff 35%,
+            #ffffff 100%);
+}
