@@ -11,7 +11,6 @@ const Home = () => {
     });
 
     const [error, setError] = useState({});
-
     const navigate = useNavigate();
 
     const handleChange = (e) => {
