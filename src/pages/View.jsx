@@ -118,7 +118,7 @@ const View = () => {
                     </div>
                 </div>
 
-                <div className="p-4 sm:p-14">
+                <div className="p-4 sm:p-6">
                     <div className="container mx-auto space-y-6 sm:space-y-10">
                         <h2 className="text-xl sm:text-2xl font-bold mb-4">
                             Recently Deleted
